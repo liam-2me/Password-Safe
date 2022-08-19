@@ -1,29 +1,18 @@
 # README #
 
-This README would normally document whatever steps are necessary to get your application up and running.
+
 
 ### What is this repository for? ###
 
-* Quick summary
-* Version
-* [Learn Markdown](https://bitbucket.org/tutorials/markdowndemo)
-
-### How do I get set up? ###
-
-* Summary of set up
-* Configuration
-* Dependencies
-* Database configuration
-* How to run tests
-* Deployment instructions
+This repository holds the code to a client and server password safe that was coded by Jon Vasallo, Liam Twomey
+and Dylan Tivnan for their Network Security Final Project. This password safe runs on an SSL client and server
+where all traffic between the client and server is encrypted using an AES/GCM/NoPadding cypher and a key that is derived
+from the clients password. All traffic is encrypted and as such any encryption and decryption is done in both the client
+and server.
 
 ### Contribution guidelines ###
 
-* Writing tests
-* Code review
-* Other guidelines
+Jon Vasallo-Vasalloj@merrimack.edu
+Liam Twomey-liam2mect@gmail.com
+Dylan Tivnan-Tivnand@merrimack.edu
 
-### Who do I talk to? ###
-
-* Repo owner or admin
-* Other community or team contact
