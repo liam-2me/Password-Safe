@@ -13,6 +13,8 @@ and server.
 ### Contribution guidelines ###
 
 Jon Vasallo-Vasalloj@merrimack.edu
+
 Liam Twomey-liam2mect@gmail.com
+
 Dylan Tivnan-Tivnand@merrimack.edu
 
